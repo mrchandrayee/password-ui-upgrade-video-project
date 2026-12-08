@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f5f7">
+<title>Password UI Upgrade | HTML CSS JS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>PASSWORD UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="section basic-section">
+    <h2>Basic Password Ui</h2>
+    <div class="basic-card">
+      <label class="basic-label" for="basicPassword">Password</label>
+      <div class="basic-input-wrap">
+        <input id="basicPassword" type="password" placeholder="Enter Password" autocomplete="new-password">
+        <button class="eye-toggle" type="button" data-toggle="basicPassword" aria-label="Show password">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+      </div>
+      <p class="basic-hint" id="basicHint">Min 8 characters</p>
+    </div>
+  </section>
+
+  <div class="inspiration">Follow For More Ui Inspiration 🚀</div>
+
+  <section class="section premium-section">
+    <h2>Premium Password Ui</h2>
+    <div class="premium-card">
+      <div class="premium-input-box" id="premiumInputBox">
+        <input id="premiumPassword" type="password" placeholder=" " autocomplete="new-password" aria-describedby="strengthText">
+        <label for="premiumPassword">Password</label>
+        <button class="eye-toggle premium-eye" type="button" data-toggle="premiumPassword" aria-label="Show password">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m4 4 16 16"/></svg>
+        </button>
+      </div>
+      <div class="strength-heading">
+        <span>Password Strength</span>
+        <strong id="strengthText">Weak</strong>
+      </div>
+      <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+      <ul class="rules" aria-label="Password requirements">
+        <li data-rule="length"><span class="rule-check">✓</span><span>8 Chars</span></li>
+        <li data-rule="upper"><span class="rule-check">✓</span><span>A-Z</span></li>
+        <li data-rule="lower"><span class="rule-check">✓</span><span>a-z</span></li>
+        <li data-rule="number"><span class="rule-check">✓</span><span>123</span></li>
+        <li data-rule="special"><span class="rule-check">✓</span><span>@#$</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>PASSWORD STRENGTH · BASIC VS PREMIUM</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
